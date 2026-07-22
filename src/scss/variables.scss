@@ -1,0 +1,31 @@
+$primary-color: #0d0e0f;
+$secondary-color: #eb0d0d;
+$accent-color: #f81d00;
+$bg-light: #0b0c0c;
+$grey: #474343;
+$text-color: #f4f5f7;
+$text-light: #ffffff;
+
+// Размеры
+$header-height: 70px;
+$sidebar-width: 280px;
+$container-max-width: 1200px; 
+
+// Отступы
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-md: 2rem;
+$spacing-lg: 2rem;
+$spacing-xl: 3rem;   
+
+// Анимация
+$transition-speed: 0.3s;
+$transition-ease: cubic-bezier(0.4, 0, 0.2, 1);
+
+// Тени
+$shadow-md: 0 4px 6px rgba(0, 0, 0, 0.15);
+$shadow-lg: 0 10px 20px rgba(0, 0, 0, 0.2);
+
+// Breakpoints
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;

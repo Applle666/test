@@ -1,0 +1,22 @@
+{
+  "name": "test-task",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.1.1"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "normalize.css": "^8.0.1",
+    "sass": "^1.101.3"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": true
+  }
+}
